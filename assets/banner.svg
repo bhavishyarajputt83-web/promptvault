@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="PromptVault banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1117"/>
+      <stop offset="1" stop-color="#232838"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <g transform="translate(90,110)">
+    <rect width="180" height="180" rx="42" fill="#1a1e2a" stroke="#f5b942" stroke-width="8"/>
+    <circle cx="90" cy="90" r="42" fill="none" stroke="#f5b942" stroke-width="12"/>
+    <circle cx="90" cy="90" r="13" fill="#f5b942"/>
+    <path d="M90 48V26M90 174v-22M48 90H26M174 90h-22" stroke="#f5b942" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <text x="330" y="185" font-family="system-ui, sans-serif" font-size="84" font-weight="700" fill="#eef0f6">PromptVault</text>
+  <text x="334" y="245" font-family="system-ui, sans-serif" font-size="34" fill="#9aa3b8">AI prompt templates for creators · Hindi + English</text>
+  <text x="334" y="300" font-family="system-ui, sans-serif" font-size="28" fill="#f5b942">Browse · Fill · Copy · Save — free &amp; open source</text>
+</svg>
