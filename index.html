@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PromptVault — Free AI Prompt Library for Creators</title>
+<meta name="description" content="Browse, fill, copy and save AI image/video prompt templates. Free and open source, Hindi + English.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <img src="assets/logo.svg" alt="" width="36" height="36">
+  <div>
+    <h1>PromptVault</h1>
+    <p class="tagline">AI prompt library for creators · Creators ke liye prompt library</p>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter">
+    <input id="search" type="search" placeholder="Search prompts… (e.g. rain, villain, hook)" aria-label="Search prompts">
+    <select id="category" aria-label="Category"><option value="">All categories</option></select>
+    <select id="tag" aria-label="Tag"><option value="">All tags</option></select>
+    <button id="show-saved" type="button" aria-pressed="false">★ My saved</button>
+  </section>
+
+  <p id="status" role="status"></p>
+  <section id="grid" class="grid" aria-label="Prompt templates"></section>
+
+  <section class="panel" id="editor" hidden aria-label="Prompt editor">
+    <button id="editor-close" type="button" class="ghost">← Back to library</button>
+    <h2 id="editor-title"></h2>
+    <p id="editor-desc" class="muted"></p>
+    <form id="vars-form"></form>
+    <label class="preview-label" for="preview">Live preview</label>
+    <textarea id="preview" rows="7" readonly></textarea>
+    <div class="row">
+      <button id="copy" type="button">Copy prompt</button>
+      <button id="save" type="button">Save to my prompts</button>
+      <span id="copy-note" class="muted" role="status"></span>
+    </div>
+  </section>
+
+  <section class="panel" aria-label="Your saved prompts">
+    <h2>My saved prompts</h2>
+    <p class="muted">Saved in your browser (localStorage). Export to back them up or move to another device.</p>
+    <ul id="saved-list"></ul>
+    <div class="row">
+      <button id="export" type="button">Export JSON</button>
+      <label class="file-label">Import JSON <input id="import" type="file" accept="application/json" hidden></label>
+      <span id="io-note" class="muted" role="status"></span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>PromptVault is free and open source (MIT). Templates are starting points — adapt them to your tool and character.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "author": "Bhavishya Rajput",
+  "description": "Free, open-source prompt library manager for AI creators \u2014 browse, fill, copy and save image/video prompt templates.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./src/promptvault.js"
+  },
+  "keywords": [
+    "ai",
+    "prompts",
+    "prompt-library",
+    "creators",
+    "video",
+    "image-generation"
+  ],
+  "license": "MIT",
+  "main": "src/promptvault.js",
+  "name": "promptvault",
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
