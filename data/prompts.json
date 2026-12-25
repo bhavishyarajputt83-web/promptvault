@@ -1,0 +1,822 @@
+[
+  {
+    "id": "cc-01",
+    "title": "Character Identity Lock Sheet",
+    "category": "character-consistency",
+    "tags": [
+      "identity",
+      "reference",
+      "continuity"
+    ],
+    "template": "Create a character reference sheet for {character}: {age} years old, {face_features}, {hair}, wearing {outfit}. Show front view, side profile and three-quarter view on a plain neutral background, same lighting in all panels, photorealistic, no text, no watermark. This exact face, hairstyle and outfit must stay identical in every future scene.",
+    "variables": [
+      "age",
+      "character",
+      "face_features",
+      "hair",
+      "outfit"
+    ],
+    "description": {
+      "en": "Lock a character's face, hair and outfit in one reference sheet before generating scenes.",
+      "hi": "Scenes banane se pehle character ka chehra, baal aur outfit ek reference sheet me lock karo."
+    }
+  },
+  {
+    "id": "cc-02",
+    "title": "Same Character, New Location",
+    "category": "character-consistency",
+    "tags": [
+      "continuity",
+      "scene-change"
+    ],
+    "template": "Use the reference image of {character} and keep the face, hairstyle, body proportions and {outfit} exactly unchanged. Place the character in {location} at {time_of_day}, {action}. Photorealistic, cinematic lighting, vertical 9:16 composition, no other people, no text.",
+    "variables": [
+      "action",
+      "character",
+      "location",
+      "outfit",
+      "time_of_day"
+    ],
+    "description": {
+      "en": "Move a locked character into a new place without changing identity.",
+      "hi": "Lock kiye character ko bina pehchan badle nayi jagah par le jao."
+    }
+  },
+  {
+    "id": "cc-03",
+    "title": "Outfit Change, Identity Kept",
+    "category": "character-consistency",
+    "tags": [
+      "outfit",
+      "wardrobe"
+    ],
+    "template": "Keep {character}'s face, hairstyle and body exactly as in the reference. Change only the clothing to {new_outfit}. Setting: {location}. Pose: {pose}. Photorealistic skin texture, natural light, no morphing, no extra fingers, no text or logos.",
+    "variables": [
+      "character",
+      "location",
+      "new_outfit",
+      "pose"
+    ],
+    "description": {
+      "en": "Change wardrobe while preserving the exact same person.",
+      "hi": "Wahi insaan rakho, sirf kapde badlo."
+    }
+  },
+  {
+    "id": "cc-04",
+    "title": "Emotion Range Sheet",
+    "category": "character-consistency",
+    "tags": [
+      "expression",
+      "acting"
+    ],
+    "template": "Generate a 3x3 expression sheet of {character} wearing {outfit}: neutral, happy, angry, sad, surprised, scared, determined, laughing, crying. Same face and lighting in every cell, plain background, photorealistic, close-up framing, no text labels.",
+    "variables": [
+      "character",
+      "outfit"
+    ],
+    "description": {
+      "en": "Capture nine expressions of one character for consistent acting shots.",
+      "hi": "Ek hi character ke nau expressions acting shots ke liye."
+    }
+  },
+  {
+    "id": "cc-05",
+    "title": "Two-Character Continuity Pair",
+    "category": "character-consistency",
+    "tags": [
+      "duo",
+      "continuity"
+    ],
+    "template": "{character_a} and {character_b} stand together in {location}. Keep both faces, heights and outfits ({outfit_a} and {outfit_b}) exactly as their references. {character_a} is {action_a} while {character_b} is {action_b}. Cinematic wide shot, photorealistic, no extra characters, no text.",
+    "variables": [
+      "action_a",
+      "action_b",
+      "character_a",
+      "character_b",
+      "location",
+      "outfit_a",
+      "outfit_b"
+    ],
+    "description": {
+      "en": "Keep two characters consistent in one frame.",
+      "hi": "Do characters ko ek frame me consistent rakho."
+    }
+  },
+  {
+    "id": "cc-06",
+    "title": "Age Progression Lock",
+    "category": "character-consistency",
+    "tags": [
+      "age",
+      "flashback"
+    ],
+    "template": "Show {character} at age {target_age} while keeping the same recognizable face structure, {distinctive_feature} and hairstyle family as the reference. Wearing {outfit}, in {location}, {mood} mood. Photorealistic, soft cinematic light, no text.",
+    "variables": [
+      "character",
+      "distinctive_feature",
+      "location",
+      "mood",
+      "outfit",
+      "target_age"
+    ],
+    "description": {
+      "en": "Show the same character younger or older for flashbacks.",
+      "hi": "Flashback ke liye wahi character chhota ya bada dikhao."
+    }
+  },
+  {
+    "id": "cc-07",
+    "title": "Mascot Character Turnaround",
+    "category": "character-consistency",
+    "tags": [
+      "mascot",
+      "3d",
+      "turnaround"
+    ],
+    "template": "Create a 3D animated-film style turnaround of {mascot}: {species_or_type}, {colors}, wearing {outfit}, signature prop {prop}. Front, side, back and three-quarter views, consistent proportions, plain studio background, soft shadows, no text.",
+    "variables": [
+      "colors",
+      "mascot",
+      "outfit",
+      "prop",
+      "species_or_type"
+    ],
+    "description": {
+      "en": "Design a mascot with consistent proportions from every angle.",
+      "hi": "Mascot ko har angle se ek jaisa design karo."
+    }
+  },
+  {
+    "id": "cc-08",
+    "title": "Consistency Repair Prompt",
+    "category": "character-consistency",
+    "tags": [
+      "fix",
+      "repair"
+    ],
+    "template": "Regenerate this scene keeping the composition of {location} and the action ({action}), but restore {character}'s exact face, hairstyle and {outfit} from the reference image. Remove any morphing, duplicate limbs or background characters. Photorealistic, sharp focus, no text, no watermark.",
+    "variables": [
+      "action",
+      "character",
+      "location",
+      "outfit"
+    ],
+    "description": {
+      "en": "Fix a generated frame where the character drifted off-model.",
+      "hi": "Bigde hue frame me character ko wapas sahi karo."
+    }
+  },
+  {
+    "id": "cv-01",
+    "title": "Cinematic Establishing Shot",
+    "category": "cinematic-video",
+    "tags": [
+      "video",
+      "wide-shot",
+      "opening"
+    ],
+    "template": "10-second cinematic video, 16:9: slow drone push-in over {location} at {time_of_day}, {weather}. {character} enters frame from the {direction} and walks toward {landmark}. Golden practical lights, shallow depth of field, film grain, no text, no watermark, natural ambient sound only.",
+    "variables": [
+      "character",
+      "direction",
+      "landmark",
+      "location",
+      "time_of_day",
+      "weather"
+    ],
+    "description": {
+      "en": "Open a film or episode with a sweeping location shot.",
+      "hi": "Film ya episode ki shuruaat bade location shot se karo."
+    }
+  },
+  {
+    "id": "cv-02",
+    "title": "Emotional Close-Up Dialogue",
+    "category": "cinematic-video",
+    "tags": [
+      "video",
+      "dialogue",
+      "close-up"
+    ],
+    "template": "10-second video, vertical 9:16: extreme close-up of {character} in {location}, tears forming, lips trembling. The character says in {language}: \"{dialogue_line}\". Camera slowly pushes in, background softly blurred, warm practical light, no subtitles, no background music.",
+    "variables": [
+      "character",
+      "dialogue_line",
+      "language",
+      "location"
+    ],
+    "description": {
+      "en": "A tearful dialogue close-up built for vertical reels.",
+      "hi": "Vertical reel ke liye rone wala dialogue close-up."
+    }
+  },
+  {
+    "id": "cv-03",
+    "title": "Rain Night Street Scene",
+    "category": "cinematic-video",
+    "tags": [
+      "video",
+      "rain",
+      "night"
+    ],
+    "template": "10-second cinematic video: {character} walks alone through a rain-soaked {location} at night, neon reflections on wet ground, holding {prop}. Slow tracking shot from the side, rain visible in backlight, moody blue and amber grade, no text, sound of rain only.",
+    "variables": [
+      "character",
+      "location",
+      "prop"
+    ],
+    "description": {
+      "en": "Moody rain-soaked night walk with neon reflections.",
+      "hi": "Baarish wali raat me neon reflection wala mood shot."
+    }
+  },
+  {
+    "id": "cv-04",
+    "title": "Hero Entry Slow Motion",
+    "category": "cinematic-video",
+    "tags": [
+      "video",
+      "hero",
+      "slow-motion"
+    ],
+    "template": "10-second video, 9:16: {character} makes a hero entry through {entrance} in slow motion, {outfit} moving with the wind, crowd parts on both sides, dust particles in backlight, low-angle camera, epic but realistic, no text, no logo, dramatic silence before one deep drum hit.",
+    "variables": [
+      "character",
+      "entrance",
+      "outfit"
+    ],
+    "description": {
+      "en": "A slow-motion hero entry for reels and trailers.",
+      "hi": "Reel aur trailer ke liye slow-motion hero entry."
+    }
+  },
+  {
+    "id": "cv-05",
+    "title": "Chase Sequence Beat",
+    "category": "cinematic-video",
+    "tags": [
+      "video",
+      "action",
+      "chase"
+    ],
+    "template": "10-second action video: {character} sprints through {location} chasing {target}, camera handheld behind the shoulder, quick pans, obstacles knocked aside, realistic motion blur, daylight, no slow motion, no text, heavy breathing and footsteps in audio.",
+    "variables": [
+      "character",
+      "location",
+      "target"
+    ],
+    "description": {
+      "en": "One breathless chase beat with handheld energy.",
+      "hi": "Handheld camera ke saath tez chase wala beat."
+    }
+  },
+  {
+    "id": "cv-06",
+    "title": "Romantic Golden Hour Moment",
+    "category": "cinematic-video",
+    "tags": [
+      "video",
+      "romance",
+      "golden-hour"
+    ],
+    "template": "10-second cinematic video, 16:9: {character_a} and {character_b} sit close in {location} during golden hour, foreheads almost touching, gentle smiles, breeze in hair, lens flare, soft romantic piano in background, no dialogue, no text.",
+    "variables": [
+      "character_a",
+      "character_b",
+      "location"
+    ],
+    "description": {
+      "en": "A quiet golden-hour romantic beat without dialogue.",
+      "hi": "Bina dialogue ke golden-hour romantic pal."
+    }
+  },
+  {
+    "id": "cv-07",
+    "title": "Horror Corridor Reveal",
+    "category": "cinematic-video",
+    "tags": [
+      "video",
+      "horror",
+      "suspense"
+    ],
+    "template": "10-second horror video: {character} walks down a dark {location} holding a flickering {light_source}. At the far end, a still figure stands facing the wall. Camera creeps forward, light flickers twice, figure does not move. No jump scare, no text, only dripping water and breathing sounds.",
+    "variables": [
+      "character",
+      "light_source",
+      "location"
+    ],
+    "description": {
+      "en": "Slow dread reveal with a motionless figure.",
+      "hi": "Bina jump scare ke dheere-dheere dar badhao."
+    }
+  },
+  {
+    "id": "cv-08",
+    "title": "Time-Lapse Transformation",
+    "category": "cinematic-video",
+    "tags": [
+      "video",
+      "timelapse",
+      "transformation"
+    ],
+    "template": "10-second time-lapse video: {location} transforms from {starting_state} to {ending_state} while {character} stands still in the center, clothes and hair moving with changing wind, sky shifting from dawn to dusk, smooth continuous motion, no text, no watermark.",
+    "variables": [
+      "character",
+      "ending_state",
+      "location",
+      "starting_state"
+    ],
+    "description": {
+      "en": "Compress a big transformation into ten seconds.",
+      "hi": "Badi tabdeeli ko dus second me dikhao."
+    }
+  },
+  {
+    "id": "ps-01",
+    "title": "Luxury Product Hero Shot",
+    "category": "product-shots",
+    "tags": [
+      "product",
+      "luxury",
+      "advertising"
+    ],
+    "template": "Studio product photograph of {product} on {surface}, dramatic side light, soft reflection below, {background_color} gradient background, fine mist in the air, ultra sharp details, advertising quality, no people, no text, no logo overlays.",
+    "variables": [
+      "background_color",
+      "product",
+      "surface"
+    ],
+    "description": {
+      "en": "A premium advertising hero shot for any product.",
+      "hi": "Kisi bhi product ka premium advertising shot."
+    }
+  },
+  {
+    "id": "ps-02",
+    "title": "Product in Hand Lifestyle",
+    "category": "product-shots",
+    "tags": [
+      "product",
+      "lifestyle"
+    ],
+    "template": "Lifestyle photo: a person's hand holding {product} in {location}, natural window light, shallow depth of field, {mood} mood, photorealistic skin and product texture, vertical 4:5 composition for social media, no text.",
+    "variables": [
+      "location",
+      "mood",
+      "product"
+    ],
+    "description": {
+      "en": "Show the product being used in real life.",
+      "hi": "Product ko asal zindagi me istemal hote dikhao."
+    }
+  },
+  {
+    "id": "ps-03",
+    "title": "Flat Lay With Props",
+    "category": "product-shots",
+    "tags": [
+      "product",
+      "flat-lay"
+    ],
+    "template": "Top-down flat lay photograph of {product} arranged with {props} on {surface}, soft even daylight, generous negative space on the {side} for text, pastel color palette, e-commerce ready, no people, no watermark.",
+    "variables": [
+      "product",
+      "props",
+      "side",
+      "surface"
+    ],
+    "description": {
+      "en": "Clean flat lay with space left for marketing text.",
+      "hi": "Marketing text ke liye jagah chhod kar saaf flat lay."
+    }
+  },
+  {
+    "id": "ps-04",
+    "title": "Splash Action Product Shot",
+    "category": "product-shots",
+    "tags": [
+      "product",
+      "action",
+      "splash"
+    ],
+    "template": "High-speed advertising photo of {product} surrounded by a frozen splash of {liquid}, droplets suspended in air, dark {background_color} background, rim lighting on the product edges, hyper-detailed, no people, no text.",
+    "variables": [
+      "background_color",
+      "liquid",
+      "product"
+    ],
+    "description": {
+      "en": "Frozen splash energy around a beverage or cosmetic product.",
+      "hi": "Drink ya cosmetic ke aas-paas jama hua splash."
+    }
+  },
+  {
+    "id": "ps-05",
+    "title": "Before-After Product Demo",
+    "category": "product-shots",
+    "tags": [
+      "product",
+      "demo",
+      "comparison"
+    ],
+    "template": "Split-frame comparison photo: left side shows {before_state}, right side shows {after_state} after using {product}. Same angle, same lighting, same background on both sides, photorealistic, clean divider line, no text labels.",
+    "variables": [
+      "after_state",
+      "before_state",
+      "product"
+    ],
+    "description": {
+      "en": "Honest before-after frame with matched angle and light.",
+      "hi": "Ek jaise angle aur roshni me before-after frame."
+    }
+  },
+  {
+    "id": "ps-06",
+    "title": "360 Product Turntable Video",
+    "category": "product-shots",
+    "tags": [
+      "product",
+      "video",
+      "turntable"
+    ],
+    "template": "8-second product video: {product} rotates slowly on a {surface} turntable against a {background_color} studio background, soft moving highlights reveal texture and finish, camera static, seamless loop, no people, no text, no music.",
+    "variables": [
+      "background_color",
+      "product",
+      "surface"
+    ],
+    "description": {
+      "en": "A seamless rotating product video for listings.",
+      "hi": "Listing ke liye ghumta hua product video."
+    }
+  },
+  {
+    "id": "af-01",
+    "title": "Anime Face-Off Standoff",
+    "category": "anime-fights",
+    "tags": [
+      "anime",
+      "standoff"
+    ],
+    "template": "Anime key visual, 16:9: {fighter_a} and {fighter_b} face off across a cracked {arena}, wind tearing at their clothes, energy auras rising — {aura_color_a} versus {aura_color_b}. Dramatic low angle, detailed cel shading, no text, no watermark.",
+    "variables": [
+      "arena",
+      "aura_color_a",
+      "aura_color_b",
+      "fighter_a",
+      "fighter_b"
+    ],
+    "description": {
+      "en": "Two fighters, two auras, one cracked arena.",
+      "hi": "Do fighters, do aura, ek toota hua maidan."
+    }
+  },
+  {
+    "id": "af-02",
+    "title": "Power-Up Transformation",
+    "category": "anime-fights",
+    "tags": [
+      "anime",
+      "power-up"
+    ],
+    "template": "10-second anime video: {character} screams as {aura_color} energy explodes outward, ground cracking in rings, hair and {outfit} whipping upward, camera shaking then pulling back to reveal the full aura pillar. No dialogue, no text, only energy roar and debris sounds.",
+    "variables": [
+      "aura_color",
+      "character",
+      "outfit"
+    ],
+    "description": {
+      "en": "The classic screaming power-up with cracking ground.",
+      "hi": "Zameen todne wala classic power-up scene."
+    }
+  },
+  {
+    "id": "af-03",
+    "title": "Speed Clash Exchange",
+    "category": "anime-fights",
+    "tags": [
+      "anime",
+      "action",
+      "speed"
+    ],
+    "template": "10-second anime fight video: {fighter_a} and {fighter_b} clash at blinding speed inside {arena}, afterimages trailing, sparks at every impact, camera whipping between wide and close shots, final frame both fists colliding mid-air. No dialogue, no text, impact sounds only.",
+    "variables": [
+      "arena",
+      "fighter_a",
+      "fighter_b"
+    ],
+    "description": {
+      "en": "Afterimage speed exchange ending in a fist clash.",
+      "hi": "Afterimage wali tez takkar, aakhir me mutthi takrati hai."
+    }
+  },
+  {
+    "id": "af-04",
+    "title": "Final Attack Charge",
+    "category": "anime-fights",
+    "tags": [
+      "anime",
+      "finisher"
+    ],
+    "template": "10-second anime video: {character} charges a massive {attack_name} — a growing sphere of {energy_color} light between both hands, rocks levitating, sky darkening, allies watching in shock from {location}. End on the release flash, no dialogue, no text.",
+    "variables": [
+      "attack_name",
+      "character",
+      "energy_color",
+      "location"
+    ],
+    "description": {
+      "en": "Charge the final attack and cut on the flash.",
+      "hi": "Final attack charge karo, flash par cut karo."
+    }
+  },
+  {
+    "id": "af-05",
+    "title": "Rival Entrance Reveal",
+    "category": "anime-fights",
+    "tags": [
+      "anime",
+      "villain",
+      "entrance"
+    ],
+    "template": "Anime still, vertical 9:16: {villain} steps out of smoke in {location}, only glowing {eye_color} eyes visible first, then the full silhouette in {outfit}, embers floating upward, terrified onlookers in foreground silhouettes, no text.",
+    "variables": [
+      "eye_color",
+      "location",
+      "outfit",
+      "villain"
+    ],
+    "description": {
+      "en": "A villain reveal through smoke and glowing eyes.",
+      "hi": "Dhuen aur chamakti aankhon se villain ki entry."
+    }
+  },
+  {
+    "id": "af-06",
+    "title": "Aftermath Quiet Moment",
+    "category": "anime-fights",
+    "tags": [
+      "anime",
+      "emotional",
+      "aftermath"
+    ],
+    "template": "Anime scene, 16:9: after the battle, {character} kneels in the ruined {arena} holding {prop}, dust settling in evening light, torn {outfit}, quiet tears, distant birds, painterly background, no text, no other characters.",
+    "variables": [
+      "arena",
+      "character",
+      "outfit",
+      "prop"
+    ],
+    "description": {
+      "en": "The silent moment after the fight ends.",
+      "hi": "Ladai ke baad ka khamosh pal."
+    }
+  },
+  {
+    "id": "hd-01",
+    "title": "Ghar Wapsi Emotional Entry",
+    "category": "hindi-drama",
+    "tags": [
+      "drama",
+      "family",
+      "entry"
+    ],
+    "template": "10-second Hindi drama video, 16:9: {character} returns home after {years} years, standing at the door of {home} with a bag, mother {mother_name} freezes mid-step, thali slips from her hands in slow motion. She whispers: \"{dialogue_line}\". Warm evening light, no subtitles, soft emotional strings.",
+    "variables": [
+      "character",
+      "dialogue_line",
+      "home",
+      "mother_name",
+      "years"
+    ],
+    "description": {
+      "en": "The long-lost son returns; the thali slips.",
+      "hi": "Saalon baad beta ghar lauta, thali gir gayi."
+    }
+  },
+  {
+    "id": "hd-02",
+    "title": "Band Kamra Ka Raaz",
+    "category": "hindi-drama",
+    "tags": [
+      "drama",
+      "mystery",
+      "suspense"
+    ],
+    "template": "10-second suspense video: {character} pushes open a door locked for {years} years inside {home}, dust bursting into a shaft of light, an old {object} covered with cloth in the center, heartbeat sound rising, camera slowly dollies in, no dialogue, no text.",
+    "variables": [
+      "character",
+      "home",
+      "object",
+      "years"
+    ],
+    "description": {
+      "en": "Opening the room that stayed locked for years.",
+      "hi": "Saalon se band kamra khulne ka suspense."
+    }
+  },
+  {
+    "id": "hd-03",
+    "title": "Saas-Bahu Takraar Scene",
+    "category": "hindi-drama",
+    "tags": [
+      "drama",
+      "family",
+      "confrontation"
+    ],
+    "template": "10-second Hindi serial scene, 16:9: in a {home} courtyard, {saas_name} points accusingly while {bahu_name} stands with folded hands, tears in eyes, family members frozen in background. Dramatic zoom on {bahu_name}'s face as she says: \"{dialogue_line}\". Bright serial lighting, no subtitles.",
+    "variables": [
+      "bahu_name",
+      "dialogue_line",
+      "home",
+      "saas_name"
+    ],
+    "description": {
+      "en": "Classic courtyard confrontation with the dramatic zoom.",
+      "hi": "Aangan me takraar aur dramatic zoom wala scene."
+    }
+  },
+  {
+    "id": "hd-04",
+    "title": "Barsaat Me Bichhadna",
+    "category": "hindi-drama",
+    "tags": [
+      "drama",
+      "romance",
+      "rain"
+    ],
+    "template": "10-second emotional video: {character_a} and {character_b} stand apart in heavy rain at {location}, a departing {vehicle} between them, {character_a} reaches out a hand that slowly falls. No dialogue, only rain and a distant train horn, cinematic blue-grey grade, no text.",
+    "variables": [
+      "character_a",
+      "character_b",
+      "location",
+      "vehicle"
+    ],
+    "description": {
+      "en": "Separation in the rain as the vehicle departs.",
+      "hi": "Baarish me bichhadne ka dard bhara scene."
+    }
+  },
+  {
+    "id": "hd-05",
+    "title": "Pita Ka Aashirwad",
+    "category": "hindi-drama",
+    "tags": [
+      "drama",
+      "father",
+      "blessing"
+    ],
+    "template": "10-second Hindi drama video: elderly {father_name} places a trembling hand on {character}'s head outside {home} at dawn, {character} touches his feet, both holding back tears. Father says: \"{dialogue_line}\". Soft morning light, gentle flute in background, no subtitles.",
+    "variables": [
+      "character",
+      "dialogue_line",
+      "father_name",
+      "home"
+    ],
+    "description": {
+      "en": "A father's blessing at dawn before a big journey.",
+      "hi": "Subah-subah pita ka aashirwad wala pal."
+    }
+  },
+  {
+    "id": "hd-06",
+    "title": "Cliffhanger Phone Call",
+    "category": "hindi-drama",
+    "tags": [
+      "drama",
+      "cliffhanger",
+      "twist"
+    ],
+    "template": "10-second cliffhanger video, vertical 9:16: {character} answers a phone in {location}, smile fading into shock as a voice says: \"{dialogue_line}\". Camera pushes into extreme close-up, background sounds cut out, end on a hard cut to black. No subtitles, no text.",
+    "variables": [
+      "character",
+      "dialogue_line",
+      "location"
+    ],
+    "description": {
+      "en": "One phone call that changes everything; cut to black.",
+      "hi": "Ek phone call sab badal deta hai, phir black screen."
+    }
+  },
+  {
+    "id": "sr-01",
+    "title": "Three-Second Hook Opener",
+    "category": "social-reels",
+    "tags": [
+      "reel",
+      "hook",
+      "vertical"
+    ],
+    "template": "Vertical 9:16 video, first 3 seconds: {character} looks straight into camera in {location} and says in Hindi: \"{hook_line}\". Big expressive reaction, fast zoom punch-in on the last word, bright lighting, no subtitles, no watermark.",
+    "variables": [
+      "character",
+      "hook_line",
+      "location"
+    ],
+    "description": {
+      "en": "Stop the scroll in the first three seconds.",
+      "hi": "Pehle teen second me scroll rukwao."
+    }
+  },
+  {
+    "id": "sr-02",
+    "title": "Transformation Reel Beat",
+    "category": "social-reels",
+    "tags": [
+      "reel",
+      "transformation"
+    ],
+    "template": "Vertical 9:16 transformation video: {character} in {before_outfit} snaps fingers at the camera in {location}; on the snap, instant cut to {after_outfit} with confident pose, same background and framing, beat-synced, no text, no watermark.",
+    "variables": [
+      "after_outfit",
+      "before_outfit",
+      "character",
+      "location"
+    ],
+    "description": {
+      "en": "Snap-cut outfit transformation on the beat.",
+      "hi": "Chutki par outfit badalne wala transformation."
+    }
+  },
+  {
+    "id": "sr-03",
+    "title": "POV Comedy Skit Frame",
+    "category": "social-reels",
+    "tags": [
+      "reel",
+      "comedy",
+      "pov"
+    ],
+    "template": "Vertical 9:16 POV comedy frame: camera is {viewer_role}'s eyes looking at {character} in {location}, who reacts with exaggerated {expression} and says in Hinglish: \"{dialogue_line}\". Bright daylight, slight handheld shake, no subtitles.",
+    "variables": [
+      "character",
+      "dialogue_line",
+      "expression",
+      "location",
+      "viewer_role"
+    ],
+    "description": {
+      "en": "POV comedy reaction straight to camera.",
+      "hi": "Camera ki taraf seedha comedy reaction."
+    }
+  },
+  {
+    "id": "sr-04",
+    "title": "Before-After Room Makeover",
+    "category": "social-reels",
+    "tags": [
+      "reel",
+      "makeover"
+    ],
+    "template": "Vertical 9:16 video: slow pan across a dull {room} in flat light, hand wipes across the lens, same pan reveals the renovated {room} in warm light with {decor}. Same camera path both times, satisfying reveal, no text, no people.",
+    "variables": [
+      "decor",
+      "room"
+    ],
+    "description": {
+      "en": "Lens-wipe room makeover reveal.",
+      "hi": "Lens wipe se kamra badalne wala reveal."
+    }
+  },
+  {
+    "id": "sr-05",
+    "title": "Street Interview Setup",
+    "category": "social-reels",
+    "tags": [
+      "reel",
+      "interview",
+      "street"
+    ],
+    "template": "Vertical 9:16 street interview frame: host {host_name} holds a microphone toward {guest} in a busy {location}, crowd blurred behind, guest mid-answer with animated expression, natural daylight, documentary realism, no subtitles, no logos.",
+    "variables": [
+      "guest",
+      "host_name",
+      "location"
+    ],
+    "description": {
+      "en": "A candid street-interview frame with blurred crowd.",
+      "hi": "Bheed ke beech street interview wala frame."
+    }
+  },
+  {
+    "id": "sr-06",
+    "title": "Loopable Ending Frame",
+    "category": "social-reels",
+    "tags": [
+      "reel",
+      "loop",
+      "ending"
+    ],
+    "template": "Vertical 9:16 video ending that loops perfectly: {character} in {location} finishes {action} and returns to the exact starting pose and framing of the first frame, seamless motion, consistent lighting throughout, no text, no fade out.",
+    "variables": [
+      "action",
+      "character",
+      "location"
+    ],
+    "description": {
+      "en": "End exactly where you began for a seamless loop.",
+      "hi": "Jahan se shuru, wahin khatm — perfect loop."
+    }
+  }
+]
